@@ -16,11 +16,14 @@
     "github>vrozaksen/renovate-config:labels.json5",
     "github>vrozaksen/renovate-config:semanticCommits.json5"
   ],
-  "dependencyDashboardTitle": "Renovate Dashboard 🤖",
+  "dependencyDashboard": {
+    "title": "Renovate Dashboard 🤖",
+    "osvVulnerabilitySummary": "unresolved"
+  },
+  "osvVulnerabilityAlerts": true,
   "suppressNotifications": [
     "prEditedNotification",
-    "prIgnoreNotification",
-    "prCreationNotification"
+    "prIgnoreNotification"
   ],
   "commitBodyTable": true,
   "rebaseWhen": "auto",
